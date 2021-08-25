@@ -39,16 +39,16 @@
 **Example :**
 
 * Fix: RSVP-1
- closes RSVP-1 (link the kanban board issue)
+  >closes RSVP-1 (link the kanban board issue)
 
 * Root cause
-  - User sign up does not work
+  >User sign up does not work
 
 * What did you do
-  - Fixed the user creation API
+  >Fixed the user creation API
 
 * Impact areas
-  - User signup page
+  >User signup page
 
 (You can attach screenshots of the working solution as well)
 
