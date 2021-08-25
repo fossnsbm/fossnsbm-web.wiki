@@ -11,10 +11,11 @@
 
 ## Branches
 
-* There are two main Branches - Development (Default)
-                                Production
+* There are two main Branches - 
+> Development (Default)
+> Production
 * You need to create a branch for every issue.
-* Don’t push your work directly to the dev branch.
+> Don’t push your work directly to the dev branch.
 
 ## Issue Types
 
