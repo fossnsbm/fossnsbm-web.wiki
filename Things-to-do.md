@@ -20,4 +20,4 @@
 
 * There are two issue types. - Features and bugs
 * Branch naming convention
-* `<issue type>/<github username of the assigne>/<issue number>`
+      `<issue type>/<github username of the assigne>/<issue number>`
