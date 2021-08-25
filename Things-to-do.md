@@ -47,8 +47,8 @@ Example :
 * What did you do
   - Fixed the user creation API
 
-Impact areas
-            - User signup page
+* Impact areas
+  - User signup page
 
 (You can attach screenshots of the working solution as well)
 
