@@ -39,7 +39,8 @@
 **Example :**
 
 * Fix: RSVP-1
-  >closes RSVP-1 (link the kanban board issue)
+
+* Closes RSVP-1 (link the kanban board issue)
 
 * Root cause
   >User sign up does not work
