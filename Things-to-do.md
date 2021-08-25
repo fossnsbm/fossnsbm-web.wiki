@@ -1,3 +1,4 @@
+# Please work on your issues according to these steps. 
 # Workflow
 * Pick an issue and assign yourself to it
 * Create a branch
