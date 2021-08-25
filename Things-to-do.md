@@ -36,9 +36,9 @@
 * Mention the changes you made in your implementation.
 * And mention all the Impact areas after you push your work.
 
-Example :
+**Example :**
 
-*Fix: RSVP-1
+* Fix: RSVP-1
  closes RSVP-1 (link the kanban board issue)
 
 * Root cause
