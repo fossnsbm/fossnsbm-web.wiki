@@ -22,3 +22,5 @@
 * Branch naming convention
 <issue type>/<github username of the assigne>/<issue number>
 
+## PR Template
+
