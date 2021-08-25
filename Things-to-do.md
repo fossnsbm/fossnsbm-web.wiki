@@ -38,14 +38,14 @@
 
 Example :
 
->Fix: RSVP-1
->closes RSVP-1 (link the kanban board issue)
+*Fix: RSVP-1
+ closes RSVP-1 (link the kanban board issue)
 
->Root cause
-> - User sign up does not work
+*Root cause
+ - User sign up does not work
 
->What did you do
->- Fixed the user creation API
+*What did you do
+ - Fixed the user creation API
 
 Impact areas
             - User signup page
